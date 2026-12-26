@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--
+        Agregador: permite compilar todos los ejercicios Maven con un solo comando.
+        Cada carpeta sigue siendo un proyecto independiente y no hereda nada de aquí.
+
+        Todo el repositorio:  mvn package
+        Un solo ejercicio:    mvn package -pl holaMundo
+    -->
+    <groupId>io.github.brian-emarquez</groupId>
+    <artifactId>learning-java</artifactId>
+    <version>1.0</version>
+    <packaging>pom</packaging>
+
+    <name>Learning Java</name>
+    <description>Ejercicios de Java: fundamentos, POO, JDBC, Servlets, JSP, JSF y Spring Boot</description>
+    <url>https://github.com/brian-emarquez/Learning-Java</url>
+
+    <modules>
+        <module>adivinar_numero_random</module>
+        <module>arreglos</module>
+        <module>arreglos_II_de_caracteres</module>
+        <module>BackingBeanJSF</module>
+        <module>BolsaTrabajoV1</module>
+        <module>BolsaTrabajoV2</module>
+        <module>BolsaTrabajoV3</module>
+        <module>BolsaTrabajoV5</module>
+        <module>BreakContinue</module>
+        <module>Busqueda_Binaria</module>
+        <module>Busqueda_Secuencial</module>
+        <module>CabecerosRespuesta</module>
+        <module>calcularvolumendeuncilindro</module>
+        <module>CarritoCompras</module>
+        <module>ciclo_doWhile</module>
+        <module>ciclo_For</module>
+        <module>ciclo_foreach</module>
+        <module>ciclo_While</module>
+        <module>CicloVidaJSFEjercicio</module>
+        <module>clasesEnJava</module>
+        <module>com.mycompany_IntroduccionJDBCMySQL_jar_1.0</module>
+        <module>com.mycompany_ManejoJDBC_jar_1.0</module>
+        <module>condicionales</module>
+        <module>condicionales_anidadas</module>
+        <module>condicionales_II_switch_case</module>
+        <module>condicionales_III_String</module>
+        <module>constantes</module>
+        <module>ControlClientes</module>
+        <module>ConverdTiposPrimitivos</module>
+        <module>CoockiesContador</module>
+        <module>DeclaracionesJSP</module>
+        <module>DocumentosJSP</module>
+        <module>Ejemplo1_MVC</module>
+        <module>Ejemplo2_MVC</module>
+        <module>EjemploHTTPSession</module>
+        <module>EjemploJSTL</module>
+        <module>EjmploExpressionLanguage</module>
+        <module>escalera_conFor</module>
+        <module>ExcelJSP</module>
+        <module>ExcelSJPExcepciones</module>
+        <module>ExpresionesJSP</module>
+        <module>fechas</module>
+        <module>holaMundo</module>
+        <module>HolaMundoJSF</module>
+        <module>HolaMundoJSP</module>
+        <module>HolaMundoServlet</module>
+        <module>holaMundoSpring</module>
+        <module>HolaMundoSpring2</module>
+        <module>HolaMundoSpringNetbeans</module>
+        <module>HolaMundoThymeleaf</module>
+        <module>HolaMundoWeb</module>
+        <module>InclusionDinamica</module>
+        <module>InclusionDinamica_Ejemplo</module>
+        <module>InclusionEstatica</module>
+        <module>Inferencia</module>
+        <module>IngresarDatosConsola</module>
+        <module>IngresarDatosViaShowInputDialog</module>
+        <module>InitializrSpringbootProject</module>
+        <module>Internacionalizacion</module>
+        <module>IntroduccionJDBC</module>
+        <module>IntroduccionJDBCMySQL</module>
+        <module>InversionOfControl</module>
+        <module>InversionOfControl2</module>
+        <module>Lombok</module>
+        <module>ManagedBeansJSF</module>
+        <module>ManejoCabeceros</module>
+        <module>ManejoCodigosEstado</module>
+        <module>ManejoCoockies</module>
+        <module>ManejoFormularioHTML</module>
+        <module>ManejoJabaBeans</module>
+        <module>ManejoJDBC</module>
+        <module>ManejoJDBC_CreacionCapas</module>
+        <module>ManejoJDBC_II</module>
+        <module>ManejoJDBC_III</module>
+        <module>ManejoJDBC_IV_Oracle</module>
+        <module>ManejoJDBC_PoolConexiones</module>
+        <module>ManejoJDBC_V_Oracle</module>
+        <module>ManejoJDBC_VI_MySQL</module>
+        <module>ManejoJDBC_VII_MySQL</module>
+        <module>ManejoJDBCTransacciones</module>
+        <module>ManejoParametros</module>
+        <module>metodos</module>
+        <module>mezclar2Arreglos</module>
+        <module>operacionesMatematicasMath</module>
+        <module>operadoresMatematicos</module>
+        <module>operadoresMatematicosCortos</module>
+        <module>operadorIncrementalDecremental</module>
+        <module>OperarioTernario</module>
+        <module>ordenamiento_burbuja</module>
+        <module>palidromos</module>
+        <module>rename</module>
+        <module>scanner</module>
+        <module>ScriptletsJSP</module>
+        <module>SpringNetbeans</module>
+        <module>tiposPrimitivos</module>
+        <module>TransaccionesJDBC</module>
+        <module>variables</module>
+        <module>variables_II_Datos_Envoltorio</module>
+    </modules>
+</project>

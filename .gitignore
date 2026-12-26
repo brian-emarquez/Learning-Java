@@ -1,222 +1,27 @@
-/holaMundo/target/
-/variables/target/
-/variables_II_Datos_Envoltorio/target/
-/contantes/target/
-/IngresarDatosConsola/target/
-/IngresarDatosViaShowInputDialog/target/
-/operadoresMatematicos/target/
-/operadoresMatematicosCortos/target/
-/operadorIncrementalDecremental/target/
-/operacionesMatematicasMath/target/
-/calcularvolumendeuncilindro/target/
-/fechas/target/
-/condicionales/target/
-/condicionales_II_switch_case/target/
-/condicionales_III_String/target/
-/condicionales_anidadas/target/
-/ciclo_While/target/
-/ciclo_doWhile/target/
-/ciclo_For/target/
-/escalera_conFor/target/
-/arreglos/target/
-/arreglos_II_de_caracteres/target/
-/ciclo_foreach/target/
-/palidromos/target/
-/mezclar2Arreglos/target/
-/Busqueda_Secuencial/target/
-/Busqueda_Binaria/target/
-/HolaMundo2/nbproject/private/
-/HolaMundo2/build/
-/Inferencia/target/
-/scanner/target/
-/tiposPrimitivos/target/
-/ConverdTiposPrimitivos/target/
-/OperarioTernario/target/
-/Creacion Metodos Java/nbproject/private/
-/Creacion_Metodos_ Java/nbproject/private/
-/Creacion_Metodos_ Java/build/
-/Contructores/nbproject/private/
-/metodo_this copy/build/
-/metodo_this copy/nbproject/private/
-/Constructores/nbproject/private/
-/Constructores/build/
-/Constructores copy/nbproject/private/
-/Sobrecarga_Constructores/nbproject/private/
-/metodo_this/nbproject/private/
-/metodo_this/build/
-/Sobrecarga_Constructores/build/
-/Sobrecarga_Constructores copy/build/
-/Sobrecarga_Constructores copy/nbproject/private/
-/Alcance_De_Variables/nbproject/private/
-/Alcance_De_Variables/build/
-/Proyecto_Caja/nbproject/private/
-/Proyecto_Caja/build/
-/Paso por Valor/nbproject/private/
-/Paso por Valor/build/
-/Paso por Valor copy/build/
-/Paso por Valor copy/nbproject/private/
-/Paso por Referencia/nbproject/private/
-/Paso por Referencia/build/
-/Retun_Null_en_Java/nbproject/private/
-/Retun_Null_en_Java/build/
-/Return_Null_en_Java/nbproject/private/
-/Return_Null_en_Java copy/nbproject/private/
-/Uso_del_This/nbproject/private/
-/Uso_del_This/build/
-/Uso_del_This_2/nbproject/private/
-/Uso_del_This_2/build/
-/Encapsulamiento/nbproject/private/
-/Encapsulamiento/build/
-/Encapsulamiento_2/nbproject/private/
-/Metodo_toString/nbproject/private/
-/Metodo_toString/build/
-/ContextoStatico/nbproject/private/
-/ContextoStatico/build/
-/ContextoStatico_2/nbproject/private/
-/ContextoStatico_2/build/
-/Herencia/nbproject/private/
-/Herencia/build/
-/Herencia_2/nbproject/private/
-/Herencia_2/build/
-/SobrecargaConstructores_Ejercicio/nbproject/private/
-/SobrecargaConstructores_Ejercicio/build/
-/SobrecargaConstructores_Ejercicio copy/build/
-/SobrecargaConstructores_Ejercicio copy/nbproject/private/
-/Sobrecarga_Metodos/build/
-/Sobrecarga_Metodos/nbproject/private/
-/Sobrecarga_de_Metodos/nbproject/private/
-/SobrecarcaMetodos/nbproject/private/
-/SobrecarcaMetodos/build/
-/Paquetes/nbproject/private/
-/Paquetes/build/
-/PalabraFinal/nbproject/private/
-/PalabraFinal/build/
-/Arreglos_III/nbproject/private/
-/Arreglos_III/build/
-/Matrices/nbproject/private/
-/Matrices/build/
-/Matrices_II/nbproject/private/
-/Matrices_II/build/
-/Matrices_III/nbproject/private/
-/Matrices_III/build/
-/Matrices_IV/nbproject/private/
-/Matrices_IV/build/
-/Ventas/nbproject/private/
-/Ventas/build/
-/Proyecto_MundoPc/nbproject/private/
-/Argumentos Variables/nbproject/private/
-/Argumentos Variables/build/
-/Enumaciones/nbproject/private/
-/Enumaciones/build/
-/Enumaciones_I/nbproject/private/
-/Enumaciones_I/build/
-/BloqueInicializacion/nbproject/private/
-/BloqueInicializacion/build/
-/BloqueInicializacion_II/nbproject/private/
-/ForEach/nbproject/private/
-/ForEach/build/
-/AutoboxingUnboxing/nbproject/private/
-/AutoboxingUnboxing/build/
-/ModificadorDeAcceso/nbproject/private/
-/ModificadorDeAcceso/build/
-/ModificadorDeAcceso-Public/build/
-/ModificadorDeAcceso-Public/nbproject/private/
-/ModificadorDeAcceso-Protected/nbproject/private/
-/ModificadorDeAcceso-Protected/build/
-/ModificadorDeAcceso-defaultPackage/nbproject/private/
-/ModificadorDeAcceso-defaultPackage/build/
-/ModificadorDeAcceso-private/nbproject/private/
-/ModificadorDeAcceso-private/build/
-/.metadata/
-/Sobreescritura12/build/
-/Sobreescritura12/nbproject/private/
-/Polimorfismo/build/
-/Polimorfismo_2/nbproject/private/
-/InterfasGrafica/nbproject/private/
-/InterfasGrafica/build/
-/Palabra_InstanceOf/nbproject/private/
-/Palabra_InstanceOf/build/
-/Palabra_InstanceOf_II/nbproject/private/
-/Palabra_InstanceOf_II/build/
-/Conversión _de_Objetos/nbproject/private/
-/Conversión _de_Objetos/build/
-/ClasesAbstractas/nbproject/private/
-/ClasesAbstractas/build/
-/Interfaces/nbproject/private/
-/Interfaces/build/
-/JavaBeans/nbproject/private/
-/JavaBeans/build/
-/ManejoExcepciones/nbproject/private/
-/ManejoExcepciones/build/
-/ManejoExcepciones_II/nbproject/private/
-<<<<<<< HEAD
-=======
-/ManejoExcepciones_II/build/
-/ManejoExcepciones_III/nbproject/private/
-/ManejoExcepciones_III/build/
-/APIColeccion/nbproject/private/
-/APIColeccion/build/
-/APIColeccion_II/nbproject/private/
-/APIColeccion_II/build/
-/APIColeccion_III/nbproject/private/
-/APIColeccion_III/build/
-/ManejoGenerics/nbproject/private/
-/ManejoGenerics/build/
->>>>>>> 7b709032fef2fd01f5829b41007a9b007814cd69
-/ManejoGenerics_II/nbproject/private/
-/ApiColeccionesGenericas/nbproject/private/
-/ApiColeccionesGenericas/build/
-/ApiColeccionesGenericas/dist/
-/ManejoArchivos/nbproject/private/
-/ManejoArchivos/build/
-/ManejoArchivos_II/nbproject/private/
-/ManejoArchivos_II/build/
-/IntroduccionJDBC/target/
-/IntroduccionJDBCMySQL/target/
-/ManejoJDBC/target/
-/ManejoJDBC_III/target/
-/ManejoJDBC_IV_Oracle/target/
-/ManejoJDBC_V_Oracle/target/
-/ManejoJDBC_VI_MySQL/target/
-/ManejoJDBC_VII_MySQL/target/
-/ManejoJDBC123/target/
-/ManejoJDBCTransaciones/target/
-/HolaMundoWeb/target/
-/HolaMundoServlet/target/
-/ManejoParametros/target/
-/ManejoFormularioHTML/target/
-/ManejoCabeceros/target/
-/ManejoCodigosEstado/target/
-/CabecerosRespuesta/target/
-/ManejoCookies/target/
-/ManejoCoockies/target/
-/CoockiesContador/target/
-/EjemploHTTPSession/target/
-/CarritoCompras/target/
-/HolaMundoJSP/target/
-/ExpresionesJSP/target/
-/ScriptletsJSP/target/
-/DeclaracionesJSP/target/
-/DocumentosJSP/target/
-/ExcelJSP/target/
-/ExcelSJPExcepciones/target/
-/InclusionEstatica/target/
-/ManejoJabaBeans/target/
-/EjmploExpressionLanguage/target/
-/EjemploJSTL/target/
-/Ejemplo1_MVC/target/
-/Ejemplo2_MVC/target/
-/Ejemplo2MVC/target/
-/HolaMundoJSF/target/
-/ControlClientes/target/
-/ManagedBeansJSF/target/
-/BackingBeanJSF/target/
-/CicloVidaJSFEjercicio/target/
-/BolsaTrabajoV1/target/
-/BolsaTrabajoV2/target/
-/BolsaTrabajoV3/target/
-/ForEach/dist/
-/BolsaTrabajoV4/target/
-/BolsaTrabajoV5/target/
+# Compilación
+target/
+build/
+dist/
+*.class
+hs_err_pid*
 
-.fake
+# NetBeans
+**/nbproject/private/
+
+# Eclipse / VS Code (en los proyectos Maven se regeneran desde el pom.xml)
+.metadata/
+.classpath
+.project
+.settings/
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Node (frontend de SpringNetbeans)
+node_modules/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

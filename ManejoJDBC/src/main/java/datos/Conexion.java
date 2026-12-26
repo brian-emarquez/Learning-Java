@@ -12,13 +12,33 @@ public class Conexion {
      return DriverManager.getConnection(JDBC_URL, JDBC_USER, JDBC_PASSWORD);
     }  
     
-    public static void close(ResultSet rs) throws SQLException {
-        rs.close();
+    public static void close(ResultSet rs) {
+        if (rs != null) {
+            try {
+                rs.close();
+            } catch (SQLException ex) {
+                ex.printStackTrace(System.out);
+            }
+        }
     }
-    public static void close(PreparedStatement smtm) throws SQLException{
-        smtm.close();
+
+    public static void close(PreparedStatement stmt) {
+        if (stmt != null) {
+            try {
+                stmt.close();
+            } catch (SQLException ex) {
+                ex.printStackTrace(System.out);
+            }
+        }
     }
-    public static void close(Connection conn) throws SQLException{
-        conn.close();
+
+    public static void close(Connection conn) {
+        if (conn != null) {
+            try {
+                conn.close();
+            } catch (SQLException ex) {
+                ex.printStackTrace(System.out);
+            }
+        }
     }
 }

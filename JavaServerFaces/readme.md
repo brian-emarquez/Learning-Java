@@ -65,7 +65,7 @@ _Modificaciones antes de empesar un proyecto_
         <dependency>
             <groupId>org.apache.logging.log4j</groupId>
             <artifactId>log4j-api</artifactId>
-            <version>2.14.1</version>
+            <version>2.26.1</version>
         </dependency>
     </dependencies>  
 ```

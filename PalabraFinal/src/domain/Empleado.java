@@ -11,8 +11,10 @@ package domain;
  */
 public class Empleado extends Persona{ /* Final: No podemos heredar de la clase padre*/
     
-    @Override /*decimos que el metoso esta en la clase padre*/
-    public void imprimir(){
-        System.out.println("Metodo imprimir desde clase hija");  
-    }
+    /* No compila: imprimir() es final en Persona, por lo que no se puede sobreescribir.
+       Descomenta el metodo para ver el error del compilador. */
+//    @Override /*decimos que el metodo esta en la clase padre*/
+//    public void imprimir(){
+//        System.out.println("Metodo imprimir desde clase hija");
+//    }
 }
